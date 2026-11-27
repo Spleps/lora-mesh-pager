@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="980" viewBox="0 0 1240 980" font-family="Noto Sans, DejaVu Sans, Liberation Sans, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1240" height="980" fill="#ffffff"/>
+<text x="620.0" y="30.0" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">SX1262: послідовність команд з прошивки</text>
+<text x="300.0" y="66.0" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="bold">Ініціалізація (один раз після ввімкнення)</text>
+<rect x="60" y="84" width="480" height="34" rx="17.0" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="300.0" y="105.4" font-size="12.5" text-anchor="middle" fill="#1f2937">Старт: NRST = 0 на 1 мс → 1</text>
+<rect x="60" y="136" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="157.4" font-size="12.5" text-anchor="middle" fill="#1f2937">Чекати BUSY = 0  (так — перед КОЖНОЮ командою)</text>
+<polyline points="300.0,118.0 300.0,127.0 300.0,136.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="188" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="209.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetStandby(STDBY_RC)</text>
+<polyline points="300.0,170.0 300.0,179.0 300.0,188.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="240" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="261.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetDIO3AsTCXOCtrl(1,8 В, ~5 мс)  — живлення TCXO</text>
+<polyline points="300.0,222.0 300.0,231.0 300.0,240.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="292" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="313.4" font-size="12.5" text-anchor="middle" fill="#1f2937">Calibrate(0x7F)  — після вибору TCXO</text>
+<polyline points="300.0,274.0 300.0,283.0 300.0,292.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="344" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="365.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetRegulatorMode(DC-DC)  — менший струм</text>
+<polyline points="300.0,326.0 300.0,335.0 300.0,344.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="396" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="417.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetDIO2AsRfSwitchCtrl(1)  — DIO2 керує ключем</text>
+<polyline points="300.0,378.0 300.0,387.0 300.0,396.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="448" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="469.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetPacketType(LoRa)</text>
+<polyline points="300.0,430.0 300.0,439.0 300.0,448.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="500" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="521.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetRfFrequency(433,92 МГц) + CalibrateImage(0x6B, 0x6F)</text>
+<polyline points="300.0,482.0 300.0,491.0 300.0,500.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="552" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="573.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetPaConfig(0x02, 0x02, 0x00, 0x01) — режим «+14 dBm»</text>
+<polyline points="300.0,534.0 300.0,543.0 300.0,552.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="604" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="625.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetTxParams(+22 → ≈ +14 dBm; менше — нижче 22, за вимірюванням)</text>
+<polyline points="300.0,586.0 300.0,595.0 300.0,604.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="656" width="480" height="34" rx="8" fill="#fde8e8" stroke="#dc2626" stroke-width="1.8"/>
+<text x="300.0" y="677.4" font-size="12.5" text-anchor="middle" fill="#1f2937">Обхід 15.2 (після POR / cold start): TxClampConfig, біти 4–1 = 1111</text>
+<polyline points="300.0,638.0 300.0,647.0 300.0,656.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="708" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="729.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetBufferBaseAddress(0, 0)</text>
+<polyline points="300.0,690.0 300.0,699.0 300.0,708.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="760" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="781.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetModulationParams(SF7, BW 500 кГц, CR 4/5)</text>
+<polyline points="300.0,742.0 300.0,751.0 300.0,760.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="812" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="833.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetPacketParams(преамбула 8, явний заголовок, CRC)</text>
+<polyline points="300.0,794.0 300.0,803.0 300.0,812.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="864" width="480" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="300.0" y="885.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetDioIrqParams(TxDone, RxDone, Timeout, CrcErr → DIO1)</text>
+<polyline points="300.0,846.0 300.0,855.0 300.0,864.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="60" y="916" width="480" height="34" rx="17.0" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="300.0" y="937.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetRx або SetRxDutyCycle (чергування)</text>
+<polyline points="300.0,898.0 300.0,907.0 300.0,916.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="900.0" y="66.0" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="bold">Передача пакета</text>
+<rect x="640" y="84" width="520" height="34" rx="17.0" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="900.0" y="105.4" font-size="12.5" text-anchor="middle" fill="#1f2937">Є що надіслати</text>
+<rect x="640" y="136" width="520" height="34" rx="8" fill="#fde8e8" stroke="#dc2626" stroke-width="1.8"/>
+<text x="900.0" y="157.4" font-size="12.5" text-anchor="middle" fill="#1f2937">Обхід 15.1: 0x0889 біт 2 = 0 (BW 500) / 1 (інші)</text>
+<polyline points="900.0,118.0 900.0,127.0 900.0,136.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="188" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="209.4" font-size="12.5" text-anchor="middle" fill="#1f2937">WriteBuffer(0, дані)</text>
+<polyline points="900.0,170.0 900.0,179.0 900.0,188.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="240" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="261.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetPacketParams(… довжина …)</text>
+<polyline points="900.0,222.0 900.0,231.0 900.0,240.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="292" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="313.4" font-size="12.5" text-anchor="middle" fill="#1f2937">SetTx(тайм-аут)  → DIO2 = 1, ключ на TX</text>
+<polyline points="900.0,274.0 900.0,283.0 900.0,292.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="344" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="365.4" font-size="12.5" text-anchor="middle" fill="#1f2937">Чекати DIO1 (TxDone або Timeout)</text>
+<polyline points="900.0,326.0 900.0,335.0 900.0,344.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="396" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="417.4" font-size="12.5" text-anchor="middle" fill="#1f2937">ClearIrqStatus → назад у прийом</text>
+<polyline points="900.0,378.0 900.0,387.0 900.0,396.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="900.0" y="490.0" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="bold">Прийом пакета</text>
+<rect x="640" y="508" width="520" height="34" rx="17.0" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="900.0" y="529.4" font-size="12.5" text-anchor="middle" fill="#1f2937">DIO1 = 1  → ESP32 прокидається</text>
+<rect x="640" y="560" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="581.4" font-size="12.5" text-anchor="middle" fill="#1f2937">GetIrqStatus: RxDone? CrcErr?</text>
+<polyline points="900.0,542.0 900.0,551.0 900.0,560.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="612" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="633.4" font-size="12.5" text-anchor="middle" fill="#1f2937">GetRxBufferStatus → довжина, адреса</text>
+<polyline points="900.0,594.0 900.0,603.0 900.0,612.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="664" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="685.4" font-size="12.5" text-anchor="middle" fill="#1f2937">ReadBuffer → байти пакета</text>
+<polyline points="900.0,646.0 900.0,655.0 900.0,664.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="716" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="737.4" font-size="12.5" text-anchor="middle" fill="#1f2937">GetPacketStatus → RSSI, SNR</text>
+<polyline points="900.0,698.0 900.0,707.0 900.0,716.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="768" width="520" height="34" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="900.0" y="789.4" font-size="12.5" text-anchor="middle" fill="#1f2937">ClearIrqStatus → пакет віддати обробці (розд. 05)</text>
+<polyline points="900.0,750.0 900.0,759.0 900.0,768.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="640" y="850" width="22" height="14" rx="3" fill="#fde8e8" stroke="#dc2626"/>
+<text x="670.0" y="862.0" font-size="12" text-anchor="start" fill="#1f2937">= обхід помилки чипа з даташиту, розділ 15 «Known Limitations»</text>
+<text x="640.0" y="892.0" font-size="12" text-anchor="start" fill="#475569">Бібліотека RadioLib робить ці кроки сама — але треба знати, що вона робить.</text>
+</svg>

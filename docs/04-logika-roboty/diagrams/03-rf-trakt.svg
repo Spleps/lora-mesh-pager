@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="470" viewBox="0 0 1260 470" font-family="Noto Sans, DejaVu Sans, Liberation Sans, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1260" height="470" fill="#ffffff"/>
+<text x="630.0" y="30.0" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Радіотракт 433 МГц: шлях сигналу на передачу і прийом</text>
+<rect x="30" y="150" width="150" height="170" rx="8" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="105.0" y="197.3" font-size="13" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">SX1262</tspan></text>
+<text x="105.0" y="214.2" font-size="13" text-anchor="middle" fill="#1f2937"></text>
+<text x="105.0" y="231.1" font-size="13" text-anchor="middle" fill="#1f2937">RFO →</text>
+<text x="105.0" y="248.0" font-size="13" text-anchor="middle" fill="#1f2937"></text>
+<text x="105.0" y="264.9" font-size="13" text-anchor="middle" fill="#1f2937">← RFI_P</text>
+<text x="105.0" y="281.8" font-size="13" text-anchor="middle" fill="#1f2937">← RFI_N</text>
+<rect x="30" y="60" width="150" height="55" rx="8" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="105.0" y="84.1" font-size="11.5" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">VR_PA</tspan></text>
+<text x="105.0" y="99.0" font-size="11.5" text-anchor="middle" fill="#1f2937">C13 47 нФ, C14 47 пФ</text>
+<rect x="220" y="60" width="160" height="55" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="300.0" y="83.9" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">L2 47 нГн</tspan></text>
+<text x="300.0" y="99.5" font-size="12" text-anchor="middle" fill="#1f2937">живлення PA</text>
+<rect x="220" y="150" width="160" height="70" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="300.0" y="173.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">Узгодження PA</tspan></text>
+<text x="300.0" y="189.2" font-size="12" text-anchor="middle" fill="#1f2937">L3 (+C29 режектор)</text>
+<text x="300.0" y="204.8" font-size="12" text-anchor="middle" fill="#1f2937">+ C17</text>
+<rect x="420" y="150" width="220" height="70" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="530.0" y="174.1" font-size="11.5" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">ФНЧ</tspan>  C17–L4–C18–L5–C19</text>
+<text x="530.0" y="189.0" font-size="11.5" text-anchor="middle" fill="#1f2937">6,8 п · 22 н · 12 п · 22 н · 6,8 п</text>
+<text x="530.0" y="204.0" font-size="11.5" text-anchor="middle" fill="#1f2937">2f0: −26 дБ, 3f0: −46 дБ</text>
+<rect x="680" y="150" width="90" height="70" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="725.0" y="173.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">C20</tspan></text>
+<text x="725.0" y="189.2" font-size="12" text-anchor="middle" fill="#1f2937">100 пФ</text>
+<text x="725.0" y="204.8" font-size="12" text-anchor="middle" fill="#1f2937">розділ.</text>
+<rect x="820" y="190" width="150" height="110" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="895.0" y="225.8" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">U6 PE4259</tspan></text>
+<text x="895.0" y="241.4" font-size="12" text-anchor="middle" fill="#1f2937">RF1 ← TX</text>
+<text x="895.0" y="257.0" font-size="12" text-anchor="middle" fill="#1f2937">RF2 → RX</text>
+<text x="895.0" y="272.6" font-size="12" text-anchor="middle" fill="#1f2937">RFC ↔ антена</text>
+<rect x="1010" y="190" width="110" height="110" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="1065.0" y="226.6" font-size="11.5" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">C26 →</tspan></text>
+<text x="1065.0" y="241.5" font-size="11.5" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">π-ланка</tspan></text>
+<text x="1065.0" y="256.5" font-size="11.5" text-anchor="middle" fill="#1f2937">C27 / L8 0 Ом</text>
+<text x="1065.0" y="271.4" font-size="11.5" text-anchor="middle" fill="#1f2937">/ C28</text>
+<rect x="1150" y="210" width="90" height="70" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="1195.0" y="241.1" font-size="13" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">J5</tspan></text>
+<text x="1195.0" y="258.0" font-size="13" text-anchor="middle" fill="#1f2937">SMA</text>
+<rect x="680" y="330" width="90" height="60" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="725.0" y="356.4" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">C23</tspan></text>
+<text x="725.0" y="372.0" font-size="12" text-anchor="middle" fill="#1f2937">100 пФ</text>
+<rect x="380" y="330" width="260" height="90" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="510.0" y="356.6" font-size="11.5" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">Балун (ґратчастий LC)</tspan></text>
+<text x="510.0" y="371.5" font-size="11.5" text-anchor="middle" fill="#1f2937">C24 → RFI_P, L6 → RFI_N</text>
+<text x="510.0" y="386.5" font-size="11.5" text-anchor="middle" fill="#1f2937">місця C25 і L7 — на землю</text>
+<text x="510.0" y="401.4" font-size="11.5" text-anchor="middle" fill="#1f2937">50 Ом → диференційний вхід</text>
+<rect x="820" y="60" width="150" height="70" rx="8" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="895.0" y="84.5" font-size="11" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">DIO2</tspan> → R15 100 Ом</text>
+<text x="895.0" y="98.8" font-size="11" text-anchor="middle" fill="#1f2937">/ C21 1 нФ → CTRL</text>
+<text x="895.0" y="113.2" font-size="11" text-anchor="middle" fill="#1f2937">VDD ← R16 / C22</text>
+<polyline points="180.0,87.5 200.0,87.5 220.0,87.5" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="300.0,115.0 300.0,132.5 250.0,132.5 250.0,150.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="180.0,185.0 200.0,185.0 220.0,185.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="380.0,185.0 400.0,185.0 420.0,185.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="640.0,185.0 660.0,185.0 680.0,185.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="770.0,185.0 795.0,185.0 820.0,185.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="970.0,245.0 990.0,245.0 1010.0,245.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="1120.0,245.0 1135.0,245.0 1150.0,245.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="865.0,300.0 865.0,360.0 770.0,360.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="821.5" y="354.0" font-size="11.5" text-anchor="start" fill="#475569" font-style="italic">RX</text>
+<polyline points="680.0,360.0 660.0,360.0 660.0,375.0 640.0,375.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="380.0,375.0 105.0,375.0 105.0,320.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="895.0,130.0 895.0,160.0 895.0,190.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="30.0" y="450.0" font-size="12" text-anchor="start" fill="#b45309">TBD 433 = номінал ще не підібрано (L3, C29, C24, L6, C25, L7, C27, C28). Стартові значення — docs/03-rozrakhunky-rf. Остаточно — NanoVNA.</text>
+</svg>

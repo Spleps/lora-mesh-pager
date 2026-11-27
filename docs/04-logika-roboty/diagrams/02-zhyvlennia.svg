@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="600" viewBox="0 0 1240 600" font-family="Noto Sans, DejaVu Sans, Liberation Sans, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1240" height="600" fill="#ffffff"/>
+<text x="620.0" y="30.0" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Живлення: звідки береться 3,3 В</text>
+<rect x="30" y="70" width="170" height="70" rx="8" fill="#fff1e0" stroke="#d97706" stroke-width="1.8"/>
+<text x="115.0" y="93.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">USB-C J1</tspan></text>
+<text x="115.0" y="109.2" font-size="12" text-anchor="middle" fill="#1f2937">R1, R2 5,1 кОм на CC</text>
+<text x="115.0" y="124.8" font-size="12" text-anchor="middle" fill="#1f2937">→ «дай 5 В»</text>
+<rect x="250" y="70" width="160" height="70" rx="8" fill="#fff1e0" stroke="#d97706" stroke-width="1.8"/>
+<text x="330.0" y="93.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">U5 USBLC6</tspan></text>
+<text x="330.0" y="109.2" font-size="12" text-anchor="middle" fill="#1f2937">захист від</text>
+<text x="330.0" y="124.8" font-size="12" text-anchor="middle" fill="#1f2937">статики</text>
+<rect x="470" y="60" width="210" height="90" rx="8" fill="#fff1e0" stroke="#d97706" stroke-width="1.8"/>
+<text x="575.0" y="85.8" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">U3 MCP73831</tspan></text>
+<text x="575.0" y="101.4" font-size="12" text-anchor="middle" fill="#1f2937">заряд 4,2 В, 500 мА (R3 2 кОм)</text>
+<text x="575.0" y="117.0" font-size="12" text-anchor="middle" fill="#1f2937">STAT → червоний D2</text>
+<text x="575.0" y="132.6" font-size="12" text-anchor="middle" fill="#1f2937">«світиться = заряджається»</text>
+<rect x="740" y="70" width="190" height="70" rx="8" fill="#fff1e0" stroke="#d97706" stroke-width="1.8"/>
+<text x="835.0" y="93.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">J2 акумулятор</tspan></text>
+<text x="835.0" y="109.2" font-size="12" text-anchor="middle" fill="#1f2937">Li-ion 1S, тільки</text>
+<text x="835.0" y="124.8" font-size="12" text-anchor="middle" fill="#1f2937">з платою захисту</text>
+<rect x="250" y="230" width="160" height="70" rx="8" fill="#fff1e0" stroke="#d97706" stroke-width="1.8"/>
+<text x="330.0" y="253.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">D1 B5819W</tspan></text>
+<text x="330.0" y="269.2" font-size="12" text-anchor="middle" fill="#1f2937">діод Шотткі</text>
+<text x="330.0" y="284.8" font-size="12" text-anchor="middle" fill="#1f2937">VBUS → VSYS</text>
+<rect x="740" y="230" width="190" height="70" rx="8" fill="#fff1e0" stroke="#d97706" stroke-width="1.8"/>
+<text x="835.0" y="253.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">Q1 AO3401A</tspan></text>
+<text x="835.0" y="269.2" font-size="12" text-anchor="middle" fill="#1f2937">P-MOSFET, затвор = VBUS</text>
+<text x="835.0" y="284.8" font-size="12" text-anchor="middle" fill="#1f2937">R5 10 кОм на землю</text>
+<rect x="470" y="240" width="210" height="50" rx="8" fill="#fff1e0" stroke="#d97706" stroke-width="1.8"/>
+<text x="575.0" y="261.4" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">VSYS</tspan>  (4,7 В від USB</text>
+<text x="575.0" y="277.0" font-size="12" text-anchor="middle" fill="#1f2937">або 3,0–4,2 В від батареї)</text>
+<rect x="470" y="360" width="210" height="80" rx="8" fill="#fff1e0" stroke="#d97706" stroke-width="1.8"/>
+<text x="575.0" y="380.8" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">U4 AP2112K-3.3</tspan></text>
+<text x="575.0" y="396.4" font-size="12" text-anchor="middle" fill="#1f2937">LDO, до 600 мА</text>
+<text x="575.0" y="412.0" font-size="12" text-anchor="middle" fill="#1f2937">EN ← SW1 (вмикач)</text>
+<text x="575.0" y="427.6" font-size="12" text-anchor="middle" fill="#1f2937">R6 100 кОм тримає EN = 0</text>
+<rect x="250" y="480" width="220" height="70" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="360.0" y="503.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">+3V3</tspan></text>
+<text x="360.0" y="519.2" font-size="12" text-anchor="middle" fill="#1f2937">ESP32, OLED, підтяжки</text>
+<text x="360.0" y="534.8" font-size="12" text-anchor="middle" fill="#1f2937">I2C, RF-ключ U6</text>
+<rect x="560" y="480" width="170" height="70" rx="8" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="645.0" y="503.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">FB1</tspan> ферит 600 Ом</text>
+<text x="645.0" y="519.2" font-size="12" text-anchor="middle" fill="#1f2937">→ <tspan font-weight="bold">3V3_RF</tspan></text>
+<text x="645.0" y="534.8" font-size="12" text-anchor="middle" fill="#1f2937">SX1262 (окремо)</text>
+<rect x="970" y="360" width="230" height="80" rx="8" fill="#f1f3f5" stroke="#64748b" stroke-width="1.8"/>
+<text x="1085.0" y="380.8" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">R7 / R8 100 кОм</tspan></text>
+<text x="1085.0" y="396.4" font-size="12" text-anchor="middle" fill="#1f2937">ділильник VBAT / 2</text>
+<text x="1085.0" y="412.0" font-size="12" text-anchor="middle" fill="#1f2937">→ IO1 (АЦП ESP32)</text>
+<text x="1085.0" y="427.6" font-size="12" text-anchor="middle" fill="#1f2937">≈ 21 мкА завжди</text>
+<polyline points="200.0,105.0 225.0,105.0 250.0,105.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="410.0,105.0 440.0,105.0 470.0,105.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="397.0" y="97.0" font-size="11.5" text-anchor="start" fill="#475569" font-style="italic">VBUS 5 В</text>
+<polyline points="680.0,105.0 710.0,105.0 740.0,105.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="681.0" y="97.0" font-size="11.5" text-anchor="start" fill="#475569" font-style="italic">VBAT</text>
+<polyline points="330.0,140.0 330.0,185.0 330.0,230.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="410.0,265.0 440.0,265.0 470.0,265.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="835.0,140.0 835.0,185.0 835.0,230.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="740.0,265.0 710.0,265.0 680.0,265.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="380.0,140.0 380.0,190.0 800.0,190.0 800.0,230.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="390.0" y="184.0" font-size="11.5" text-anchor="start" fill="#475569" font-style="italic">VBUS на затвор: є USB → Q1 закритий</text>
+<polyline points="575.0,290.0 575.0,325.0 575.0,360.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="515.0,440.0 515.0,460.0 360.0,460.0 360.0,480.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="645.0,440.0 645.0,460.0 645.0,480.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="930.0,105.0 1085.0,105.0 1085.0,360.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="30.0" y="200.0" font-size="12" text-anchor="start" fill="#1f2937">Від USB: струм іде через D1,</text>
+<text x="30.0" y="216.0" font-size="12" text-anchor="start" fill="#1f2937">Q1 закритий, батарея лише</text>
+<text x="30.0" y="232.0" font-size="12" text-anchor="start" fill="#1f2937">заряджається.</text>
+<text x="950.0" y="480.0" font-size="12" text-anchor="start" fill="#1f2937">Без USB: затвор Q1 = 0 В,</text>
+<text x="950.0" y="496.0" font-size="12" text-anchor="start" fill="#1f2937">Q1 відкритий → плата живиться</text>
+<text x="950.0" y="512.0" font-size="12" text-anchor="start" fill="#1f2937">від батареї (спад ≈ 0,01 В).</text>
+</svg>

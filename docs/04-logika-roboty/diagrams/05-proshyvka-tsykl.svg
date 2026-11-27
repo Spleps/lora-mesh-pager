@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" font-family="Noto Sans, DejaVu Sans, Liberation Sans, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1200" height="790" fill="#ffffff"/>
+<text x="600.0" y="30.0" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="bold">Прошивка (план): головний цикл</text>
+<rect x="470" y="50" width="260" height="46" rx="23.0" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="600.0" y="77.5" font-size="13" text-anchor="middle" fill="#1f2937">Увімкнення / скидання</text>
+<rect x="420" y="120" width="360" height="60" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="600.0" y="146.4" font-size="12" text-anchor="middle" fill="#1f2937">Ініціалізація: годинник, кнопки (внутр. підтяжки),</text>
+<text x="600.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2937">екран, SX1262 (розд. 04), налаштування з NVS</text>
+<rect x="420" y="205" width="360" height="50" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="600.0" y="234.2" font-size="12" text-anchor="middle" fill="#1f2937">Завантажити ключі шифрування й лічильник пакетів</text>
+<rect x="420" y="285" width="360" height="70" rx="8" fill="#e6f0ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="600.0" y="308.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">Сон</tspan>: радіо в RxDutyCycle (слухає «вікнами»)</text>
+<text x="600.0" y="324.2" font-size="12" text-anchor="middle" fill="#1f2937">ESP32 у light/deep sleep, екран вимкнено</text>
+<text x="600.0" y="339.8" font-size="12" text-anchor="middle" fill="#1f2937">прокидання: DIO1, кнопка, таймер</text>
+<polygon points="600.0,395 705,450.0 600.0,505 495,450.0" fill="#fffbe6" stroke="#ca8a04" stroke-width="1.8"/>
+<text x="600.0" y="446.1" font-size="13" text-anchor="middle" fill="#1f2937">Причина</text>
+<text x="600.0" y="463.0" font-size="13" text-anchor="middle" fill="#1f2937">прокидання?</text>
+<rect x="60" y="560" width="300" height="80" rx="8" fill="#e7f7ec" stroke="#16a34a" stroke-width="1.8"/>
+<text x="210.0" y="588.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">Прийом пакета</tspan></text>
+<text x="210.0" y="604.2" font-size="12" text-anchor="middle" fill="#1f2937">перевірка, показ, ретрансляція</text>
+<text x="210.0" y="619.8" font-size="12" text-anchor="middle" fill="#1f2937">(див. схему 06)</text>
+<rect x="450" y="560" width="300" height="80" rx="8" fill="#f1f3f5" stroke="#64748b" stroke-width="1.8"/>
+<text x="600.0" y="588.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">Меню</tspan>: вибрати фразу / адресата</text>
+<text x="600.0" y="604.2" font-size="12" text-anchor="middle" fill="#1f2937">→ надіслати (див. схему 07)</text>
+<text x="600.0" y="619.8" font-size="12" text-anchor="middle" fill="#1f2937">екран гасне через 20 с</text>
+<rect x="840" y="560" width="300" height="80" rx="8" fill="#fff1e0" stroke="#d97706" stroke-width="1.8"/>
+<text x="990.0" y="588.6" font-size="12" text-anchor="middle" fill="#1f2937"><tspan font-weight="bold">Таймер</tspan>: виміряти батарею,</text>
+<text x="990.0" y="604.2" font-size="12" text-anchor="middle" fill="#1f2937">маяк «я в мережі» раз на N хв,</text>
+<text x="990.0" y="619.8" font-size="12" text-anchor="middle" fill="#1f2937">забути старі ID пакетів</text>
+<rect x="450" y="705" width="300" height="56" rx="8" fill="#fde8e8" stroke="#dc2626" stroke-width="1.8"/>
+<text x="600.0" y="729.4" font-size="12" text-anchor="middle" fill="#1f2937">Батарея &lt; 3,4 В? → попередити,</text>
+<text x="600.0" y="745.0" font-size="12" text-anchor="middle" fill="#1f2937">&lt; 3,2 В → вимкнути радіо</text>
+<polyline points="600.0,96.0 600.0,108.0 600.0,120.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="600.0,180.0 600.0,192.5 600.0,205.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="600.0,255.0 600.0,270.0 600.0,285.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="600.0,355.0 600.0,375.0 600.0,395.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="495.0,450.0 210.0,450.0 210.0,560.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="312.5" y="442.0" font-size="11.5" text-anchor="start" fill="#475569" font-style="italic">DIO1</text>
+<polyline points="600.0,505.0 600.0,532.5 600.0,560.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="606.0" y="522.8" font-size="11.5" text-anchor="start" fill="#475569" font-style="italic">кнопка</text>
+<polyline points="705.0,450.0 990.0,450.0 990.0,560.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="847.5" y="442.0" font-size="11.5" text-anchor="start" fill="#475569" font-style="italic">таймер</text>
+<polyline points="990.0,640.0 990.0,733.0 750.0,733.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="210.0,640.0 210.0,676.0 30.0,676.0 30.0,320.0 420.0,320.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="600.0,640.0 600.0,676.0 30.0,676.0 30.0,320.0 420.0,320.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="450.0,733.0 30.0,733.0 30.0,320.0 420.0,320.0" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="40.0" y="312.0" font-size="11.5" text-anchor="start" fill="#475569" font-style="italic">назад у сон</text>
+</svg>
