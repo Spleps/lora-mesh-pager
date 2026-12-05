@@ -4,3 +4,4 @@ route/
 __pycache__/
 *.lck
 *-backups/
+.pio/
